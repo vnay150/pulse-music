@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.sources/
+Pulse.zip
+node_modules/
+*.log
+test-results/

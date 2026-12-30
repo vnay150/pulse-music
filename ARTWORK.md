@@ -1,0 +1,23 @@
+# Pulse assets
+
+The built-in Imagegen tool created the two original artwork sources. WebP packaging and slicing used Sharp. The app icon and avatar are original vector graphics.
+
+## Headphones
+
+Used in [the banner](public/art/headphones.webp) and the sign-in background. The prompt was
+
+> Use case: stylized-concept. A premium ultra-wide 3:1 cinematic 3D advertising artwork, wallpaper only, no text. A pair of large, beautifully industrial-designed, unbranded, over-ear studio headphones levitating at a dynamic diagonal three-quarter angle on the RIGHT side of the panorama, the padded headband going towards the top right, nearest earcup at center-right facing us. Headphones are black satin graphite, black leather chunky upholstered earpad cushions with visible seams, detailed micro-perforated grille, shiny black metal, a narrow very bright acid lime yellow-green backlit ring around the earcup, an elegant small angular lime soundwave motif inset in the center of the smooth dark outer earcup. Dramatic bright acid yellow-green rim light and silver specular reflections make the product pop, extremely tactile, photoreal ray-traced premium product shot. Background is a soft black to forest olive green haze with a vibrant neon yellow-lime backlight behind the product on the far RIGHT, a few very fine curving long exposure light trails and floating glint particles sweep under and behind the headphones for movement and depth. Modern premium art direction, punchy chiaroscuro. Leave the entire LEFT 48% as empty very dark almost black moody charcoal green atmosphere. Center of the headphones is at x=73%, y=49%, width about 36% of canvas. Crop the very top of the headband if necessary. This image must look amazing when cropped as a very wide horizontal strip. Absolutely NO words, lettering, text, UI, borders, mockup, or people.
+
+## Album artwork
+
+The nine squares were exported in row order to [the artwork directory](public/art/) as `0.webp` through `8.webp`. The prompt was
+
+> Use case: stylized-concept. A contact sheet of 9 exceptional, very different album cover artworks. Format a PERFECT SQUARE image divided into a BORDERLESS three by three grid, ALL 9 squares equal size PRECISELY aligned, artworks touch edge-to-edge, absolutely no margins or padding. Each square is an extremely stylish, easy to read, modern indie music cover with a bold focal point. No text or lettering on ANY of the images, no watermarks. Top row left: Atmospheric single dark silhouette of a stylish adult man seen from behind wearing a black jacket standing in a hazy deep orange red sunset with a huge setting white-hot sun, high contrast, cinematic grain. Top row center: surreal bright shiny liquid chrome butterfly sculpture reflecting sky on a vivid periwinkle blue background, small four-point sparkles. Top right: Moody analog black and white close-up portrait of the side profile of a stylish adult male music producer in a black jacket and dark sunglasses, hair curly, off-white background, motion blur. Middle row left: vibrant saturated pink and purple nocturnal Japanese neon city with the dark rear of a retro sports car at street level, cinematic red lights and long motion trails. Middle center: green sunlit meadow grass and flowers on a hill and dramatic fluffy clouds in a rich blue sky, dreamlike, analog landscape photography. Middle right: bold close-up macro photo of a single glowing deep orange-red oriental poppy flower with translucent petals on a very dark indigo navy blue background. Bottom left: moody teal misty pine forest mountains. Bottom center: a distant astronaut in a white spacesuit alone on a lavender otherworldly planet, purple sky. Bottom right: vibrant golden yellow abstract close-up graphic of rippling vinyl grooves with black shadows. 9 iconic, striking, beautifully composed full-bleed artworks. NO text, titles, dividers, frames or margins. EXACT three by three grid.
+
+## Demo audio
+
+Sound generated one original instrumental sampler. The six 24-second sections were separated and given short fades with FFmpeg, then encoded as [MP3 previews](public/music/). Song titles, artists and album names in the demo are illustrative labels. No commercial recordings or external music catalog are included.
+
+## Local dependencies
+
+[DM Sans](public/art/dm-sans-license.txt) is bundled from @fontsource-variable/dm-sans 6.0.1. The [Lucide](public/art/lucide-license.txt) icon subset is exported as SVG paths. [Metadata parsing licenses](public/art/metadata-licenses.txt) cover the bundled music-metadata 13.11.0 parser and its dependencies. The browser bundle exports parseBlob and is built with esbuild's browser target.

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101011">
+  <link rel="icon" href="/art/icon-192.png">
+  <link rel="apple-touch-icon" href="/art/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preload" href="/art/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <title>Pulse • Music player</title>
+</head>
+<body>
+  <aside>
+    <button data-view="home" aria-label="Pulse home"><span class="logo"><svg viewBox="0 0 88 80" aria-hidden="true"><path d="M8 35v10m14-24v38M36 8v64M50 22v36M64 18v44m14-27v10" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" transform="translate(7 0) skewX(-10)"/></svg>Pulse</span></button>
+    <nav id="menu"></nav>
+    <div class="label side-title">Playlists<button class="icon-btn" data-do="create" title="Create playlist" aria-label="Create playlist"></button></div>
+    <div id="playlists"></div>
+    <div id="side-end"></div>
+  </aside>
+  <main>
+    <header>
+      <button data-view="home" class="mobile-logo" aria-label="Pulse home"><span class="logo"><svg viewBox="0 0 88 80" aria-hidden="true"><path d="M8 35v10m14-24v38M36 8v64M50 22v36M64 18v44m14-27v10" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" transform="translate(7 0) skewX(-10)"/></svg>Pulse</span></button>
+      <div id="searchbar">
+        <input type="search" id="search" autocomplete="off" placeholder="Search songs, artists, albums..." aria-label="Search music">
+        <kbd>/</kbd>
+      </div>
+      <div class="actions">
+        <button class="icon-btn mobile-search" data-do="search" aria-label="Search music"></button>
+        <button class="pill" data-do="import" id="import" title="Import music"></button>
+        <button data-do="account" title="Account" id="profile"></button>
+      </div>
+    </header>
+    <div id="page"></div>
+  </main>
+  <footer id="player" aria-label="Music player"></footer>
+  <nav id="tabs" aria-label="Navigation"></nav>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status"></div>
+  <input id="files" type="file" multiple accept="audio/*,.mp3,.m4a,.aac,.wav,.flac,.ogg,.opus,.webm" hidden>
+  <input id="folders" type="file" multiple webkitdirectory hidden>
+  <audio preload="metadata" id="audio"></audio>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
